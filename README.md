@@ -26,6 +26,13 @@ AKORT Mühendislik, karmaşık yapıların teknik ihtiyaçlarını bütüncül b
 | **Maliyet ve Teknik Danışmanlık** | Keşif, metraj, hakediş kontrolü, maliyet kontrolü, ihale dosyası inceleme |
 | **Yazılım ve Dijital Çözümler** | BIM eklentileri ve otomasyon, hesap ve raporlama araçları, proje takip panoları |
 
+## Markalarımız
+
+| Marka | Ne yapar |
+|---|---|
+| [**PROJENIVO**](https://www.projenivo.com) | Mühendislik, CAD, BIM ve yazılım proje desteği: AutoCAD, SolidWorks, Revit, ANSYS analizi, mühendislik hesapları, 3D render |
+| [**INOBIM**](https://www.inobim.com) | BIM modelleme ve koordinasyon: Revit, MEP koordinasyonu, Scan-to-BIM, IFC teslimatları |
+
 ## Teknolojiler
 
 ![IFC](https://img.shields.io/badge/IFC-002147?style=flat-square)
