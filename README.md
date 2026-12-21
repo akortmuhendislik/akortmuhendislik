@@ -28,10 +28,13 @@ AKORT Mühendislik, karmaşık yapıların teknik ihtiyaçlarını bütüncül b
 
 ## Markalarımız
 
-| Marka | Ne yapar |
-|---|---|
-| <a href="https://www.projenivo.com"><img src="projenivo.png" alt="PROJENIVO" width="220"></a> | Mühendislik, CAD, BIM ve yazılım proje desteği: AutoCAD, SolidWorks, Revit, ANSYS analizi, mühendislik hesapları, 3D render |
-| <a href="https://www.inobim.com"><img src="inobim.png" alt="INOBIM" width="220"></a> | BIM modelleme ve koordinasyon: Revit, MEP koordinasyonu, Scan-to-BIM, IFC teslimatları |
+<a href="https://www.projenivo.com"><img src="projenivo.png" alt="PROJENIVO" width="420"></a>
+
+Mühendislik, CAD, BIM ve yazılım proje desteği: AutoCAD, SolidWorks, Revit, ANSYS analizi, mühendislik hesapları, 3D render
+
+<a href="https://www.inobim.com"><img src="inobim.png" alt="INOBIM" width="300"></a>
+
+BIM modelleme ve koordinasyon: Revit, MEP koordinasyonu, Scan-to-BIM, IFC teslimatları
 
 ## Teknolojiler
 
